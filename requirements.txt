@@ -10,3 +10,4 @@ fastapi
 uvicorn[standard]
 pywebpush
 groq
+six  # mplfinance が使うが python-dateutil 4.x で間接依存から外れた
